@@ -13,11 +13,11 @@ const Footer = () => {
         <div className="flex flex-col lg:flex-row items-center space-y-2 lg:space-y-0 lg:space-x-6">
           <span className="text-gray-400 flex items-center text-sm lg:text-base">
             <FaEnvelope className="mr-2 text-gray-100" />
-            sudebm789@gmail.com
+            perlamanikanta02@gmail.com
           </span>
           <span className="text-gray-400 flex items-center text-sm lg:text-base">
             <FaPhone className="mr-2 text-gray-100" />
-            +977 9841770366
+            +91 9391340840
           </span>
         </div>
 
@@ -31,7 +31,7 @@ const Footer = () => {
       </div>
 
       <p className="text-gray-400 mt-4 text-sm">
-        &copy; 2024 Sudev Thapa Magar. All rights reserved.
+        &copy; 2025 Perla Manikanta. All rights reserved.
       </p>
     </footer>
   );

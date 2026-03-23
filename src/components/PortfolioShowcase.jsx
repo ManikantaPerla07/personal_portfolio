@@ -1,126 +1,167 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import weatherPreview from "../assets/WeatherApp-preview.png";
-import todoListPreview from "../assets/Todo-list-preview.png";
-import ecommercePreview from "../assets/laptopia-preview.png";
-import kanbanPreview from "../assets/kanban-board-preview.png";
+import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { FaArrowLeft, FaArrowRight, FaExternalLinkAlt, FaGithub } from "react-icons/fa";
+import { FiTarget } from "react-icons/fi";
+
+const baseUrl = import.meta.env.BASE_URL;
 
 const projects = [
   {
-    title: 'Weather App',
-    description: 'Track real-time weather conditions for any location using a clean and responsive interface.',
-    image: weatherPreview,
-    link: 'https://sudevo7.github.io/weather-app/',
+    title: "Career Guidance AI System",
+    description: "A machine learning based web application predicting career paths based on user skills and interests. Built with Python, Flask, and scikit-learn.",
+    tags: ["Machine Learning", "Python", "Flask"],
+    image: `${baseUrl}career-ai.png`,
+    liveLink: "https://manikantaperla07.github.io/AI-Career-Guidance-System/",
+    codeLink: "https://github.com/ManikantaPerla07/AI-Career-Guidance-System",
   },
   {
-    title: 'To-Do List',
-    description: 'Organize your daily tasks with this simple and intuitive to-do list application.',
-    image: todoListPreview,
-    link: 'https://sudevo7.github.io/my-todo-list/',
+    title: "Zerodha Clone",
+    description: "A full-stack trading dashboard clone replicating core features of Zerodha using JavaScript, Node.js, and HTML5/CSS3.",
+    tags: ["Full-Stack", "JavaScript", "Node.js"],
+    image: `${baseUrl}zerodha.png`,
+    liveLink: "https://github.com/ManikantaPerla07/Zerodha",
+    codeLink: "https://github.com/ManikantaPerla07/Zerodha",
   },
   {
-    title: "E-commerce Website",
-    description: "An e-commerce website focused on showcasing and selling laptops with a user-friendly interface.",
-    link: "https://sudevo7.github.io/ecommerce-site/",
-    image: ecommercePreview,
-  },
-  {
-    title: "Kanban Board",
-    description: "A simple and interactive Kanban board for task management and workflow organization.",
-    link: "https://sudevo7.github.io/kanban-board/",
-    image: kanbanPreview, 
-  },
-];
-
-const certifications = [
-  {
-    title: "Responsive Web Design",
-    description: "Mastered responsive design principles and web development fundamentals.",
-    link: "https://www.freecodecamp.org/certification/sudevmagar/responsive-web-design",
-    image: "https://i.imgur.com/fPqc5ze.png",
-  },
-  {
-    title: "JavaScript Algorithms and Data Structures",
-    description: "Gained skills in JavaScript algorithms, ES6, and functional programming techniques.",
-    link: "https://www.freecodecamp.org/certification/SudevMagar/javascript-algorithms-and-data-structures-v8",
-    image: "https://i.imgur.com/zM5Q2Xy.png",
+    title: "Diabetes Risk System",
+    description: "Deep learning model designed for early diabetes risk assessment using Python, TensorFlow, Keras, and Flask framework.",
+    tags: ["Deep Learning", "TensorFlow", "Keras"],
+    image: `${baseUrl}Diabetes.png`,
+    liveLink: "https://manikantaperla07.github.io/healthcare/",
+    codeLink: "https://github.com/ManikantaPerla07/healthcare",
   },
 ];
 
 const PortfolioShowcase = () => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  const handleNext = () => {
+    setCurrentIndex((prev) => (prev + 1) % projects.length);
+  };
+
+  const handlePrev = () => {
+    setCurrentIndex((prev) => (prev - 1 + projects.length) % projects.length);
+  };
+
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 50 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.8 }}
-      className="p-8"
-      id="portfolio"
-    >
-      <h2 className="text-3xl font-bold mb-8 text-gray-100">Portfolio Showcase</h2>
-      <p className="text-gray-300 mb-8">
-        Here are some of the projects I've worked on and certifications I've earned. Each reflects my passion for solving real-world problems through technology.
-      </p>
-      
-      <h3 className="text-2xl font-bold mb-4 text-gray-100">Projects</h3>
-      <div className="grid gap-6 md:grid-cols-2 mb-8">
-        {projects.map((project, i) => (
-          <div
-            key={i}
-            className="relative overflow-hidden rounded-lg bg-gray-700 hover:bg-gray-600 transition group"
-          >
-            <img
-              src={project.image}
-              className="w-full h-48 object-cover group-hover:brightness-50 transition"
-              alt={project.title}
-            />
-            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 transition"
-              >
-                Live Preview
-              </a>
-            </div>
-            <div className="p-6">
-              <h3 className="text-xl font-bold mb-2 text-gray-100">{project.title}</h3>
-              <p className="text-gray-300">{project.description}</p>
-            </div>
-          </div>
-        ))}
+    <section className="bg-black text-white py-24 px-6 md:px-20 overflow-hidden" id="portfolio">
+      <div className="max-w-7xl mx-auto flex flex-col items-center mb-16">
+        <div className="border border-gray-600 rounded-full px-4 py-1 text-xs uppercase tracking-widest mb-6 text-gray-400 text-center">
+          My Projects
+        </div>
+        <h2 className="text-4xl md:text-5xl lg:text-5xl font-extrabold italic text-center">
+          Selected Works
+        </h2>
       </div>
 
-      <h3 className="text-2xl font-bold mb-4 text-gray-100">Certifications</h3>
-      <div className="grid gap-6 md:grid-cols-2">
-        {certifications.map((cert, i) => (
-          <div
-            key={i}
-            className="relative overflow-hidden rounded-lg bg-gray-700 hover:bg-gray-600 transition group"
-          >
-            <img
-              src={cert.image}
-              className="w-full h-48 object-cover group-hover:brightness-50 transition"
-              alt={cert.title}
-            />
-            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-              <a
-                href={cert.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 transition"
-              >
-                View Certification
-              </a>
-            </div>
-            <div className="p-6">
-              <h3 className="text-xl font-bold mb-2 text-gray-100">{cert.title}</h3>
-              <p className="text-gray-300">{cert.description}</p>
-            </div>
+      <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-20">
+        
+        {/* Left Side: Details */}
+        <div className="w-full lg:w-1/2 flex flex-col justify-center">
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={currentIndex}
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: 30 }}
+              transition={{ duration: 0.3 }}
+            >
+              <div className="mb-6">
+                <FiTarget className="text-3xl text-gray-500 mb-6" />
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold italic uppercase tracking-tight flex items-center gap-4">
+                  {projects[currentIndex].title}
+                  {projects[currentIndex].liveLink !== "#" && (
+                     <a href={projects[currentIndex].liveLink} target="_blank" rel="noreferrer" className="text-2xl text-gray-400 hover:text-white transition">
+                        <FaExternalLinkAlt />
+                     </a>
+                  )}
+                </h2>
+              </div>
+              
+              <p className="text-gray-400 text-lg md:text-xl leading-relaxed mb-8 min-h-[120px]">
+                {projects[currentIndex].description}
+              </p>
+
+              {/* Tags */}
+              <div className="flex flex-wrap gap-4 mb-10">
+                {projects[currentIndex].tags.map((tag, i) => (
+                  <span key={i} className="px-5 py-2 border border-gray-600 rounded-full text-sm text-gray-300 font-semibold tracking-wide">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              {/* Action Buttons: Live & Code */}
+              <div className="flex items-center gap-4 mb-12">
+                 {projects[currentIndex].liveLink !== "#" && (
+                   <a href={projects[currentIndex].liveLink} target="_blank" rel="noreferrer" className="flex items-center gap-2 border border-white px-6 py-3 rounded-full text-sm font-bold uppercase transition hover:bg-white hover:text-black">
+                     <FaExternalLinkAlt className="text-lg" /> Live Demo
+                   </a>
+                 )}
+                 <a href={projects[currentIndex].codeLink} target="_blank" rel="noreferrer" className="flex items-center gap-2 border border-gray-600 text-gray-300 px-6 py-3 rounded-full text-sm font-bold uppercase transition hover:border-white hover:text-white">
+                   <FaGithub className="text-xl" /> View Code
+                 </a>
+              </div>
+            </motion.div>
+          </AnimatePresence>
+
+          {/* Navigation Arrows */}
+          <div className="flex items-center gap-4">
+            <button onClick={handlePrev} className="w-14 h-14 border-2 border-gray-600 rounded-full flex items-center justify-center text-gray-400 hover:border-white hover:text-white hover:bg-gray-800 transition">
+              <FaArrowLeft className="text-xl" />
+            </button>
+            <button onClick={handleNext} className="w-14 h-14 border-2 border-gray-600 rounded-full flex items-center justify-center text-gray-400 hover:border-white hover:text-white hover:bg-gray-800 transition">
+              <FaArrowRight className="text-xl" />
+            </button>
           </div>
-        ))}
+        </div>
+
+        {/* Right Side: Stacked Cards */}
+        <div className="w-full lg:w-1/2 relative h-[400px] md:h-[500px] mt-10 lg:mt-0 perspective-1000">
+           {projects.map((project, index) => {
+              let stackIndex = index - currentIndex;
+              if (stackIndex < 0) stackIndex += projects.length;
+
+              const zIndex = 40 - stackIndex * 10;
+              const topOffset = stackIndex * 40; 
+              const leftOffset = stackIndex * 40; 
+              const scale = 1 - stackIndex * 0.08; 
+              const opacity = stackIndex > 2 ? 0 : 1; 
+
+              return (
+                 <motion.div
+                   key={index}
+                   className="absolute top-0 right-0 w-full max-w-[550px] aspect-[4/3] shadow-2xl rounded-xl overflow-hidden cursor-pointer border border-gray-700 bg-gray-900 flex flex-col hover:border-gray-400 transition-colors"
+                   style={{ zIndex, originX: 0, originY: 0 }}
+                   animate={{ 
+                     top: `${topOffset}px`, 
+                     left: `${leftOffset}px`, 
+                     scale: scale,
+                     opacity: opacity,
+                   }}
+                   transition={{ duration: 0.5, ease: "easeInOut" }}
+                   onClick={() => setCurrentIndex(index)}
+                 >
+                   {/* Card Header (like browser tab) */}
+                   <div className="h-12 bg-black flex items-center px-4 border-b border-gray-800">
+                     <span className="text-sm text-gray-300 font-bold flex items-center gap-3">
+                       <span className="w-6 h-6 rounded-full bg-white flex items-center justify-center text-black font-black text-[10px]">{project.title.charAt(0)}</span>
+                       {project.title}
+                     </span>
+                   </div>
+                   {/* Card Image */}
+                   <div className="flex-1 overflow-hidden relative">
+                     <img src={project.image} alt={project.title} className="w-full h-full object-cover opacity-80" />
+                     {/* Overlay to darken background cards slightly */}
+                     {stackIndex > 0 && <div className="absolute inset-0 bg-black bg-opacity-40" />}
+                   </div>
+                 </motion.div>
+              );
+           })}
+        </div>
+
       </div>
-    </motion.div>
+    </section>
   );
 };
 

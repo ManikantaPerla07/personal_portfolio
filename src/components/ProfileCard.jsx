@@ -33,18 +33,18 @@ const ProfileCard = () => {
 
         {/* Name */}
         <h1 className="text-2xl lg:text-2xl font-bold text-center text-gray-100 mb-4">
-          Sudev Thapa Magar
+          Perla Manikanta
         </h1>
 
         {/* Typewriter Effect */}
         <div className="min-h-[80px] lg:min-h-[100px]">
           <TypeAnimation
             sequence={[
-              "Frontend Developer",
+              "AI / ML Engineer",
               2000,
-              "Bringing designs to life",
+              "Full-Stack Developer",
               2000,
-              "Crafting intuitive interfaces.",
+              "Building intelligent systems.",
               2000,
             ]}
             wrapper="div"
@@ -57,14 +57,14 @@ const ProfileCard = () => {
         {/* Social Links */}
         <div className="flex justify-center space-x-4 mb-4">
           <a
-            href="https://github.com/sudevo7"
+            href="https://github.com/ManikantaPerla07"
             target="_blank"
             className="p-3 bg-gray-600 rounded-full hover:bg-gray-500 transition"
           >
             <FaGithub className="text-xl lg:text-2xl text-gray-100" />
           </a>
           <a
-            href="https://linkedin.com/in/sudevo7"
+            href="https://www.linkedin.com/in/manikanta-perla-cse/"
             target="_blank"
             className="p-3 bg-gray-600 rounded-full hover:bg-gray-500 transition"
           >
@@ -75,13 +75,13 @@ const ProfileCard = () => {
         {/* Email Section (Fixed Alignment) */}
         <div className="flex justify-center items-center space-x-2 mb-4">
           <FaEnvelope className="text-gray-100 text-xl" />
-          <span className="text-gray-100 text-lg">sudebm789@gmail.com</span>
+          <span className="text-gray-100 text-lg">perlamanikanta02@gmail.com</span>
         </div>
 
         {/* Resume Download Button */}
         <div className="mt-6">
           <a
-            href="/personal-portfolio/Resume-Sudev.pdf"
+            href="#"
             download
             className="w-full bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 transition flex items-center justify-center"
           >
