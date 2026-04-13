@@ -13,7 +13,7 @@ This portfolio showcases:
 - Skills section (languages, tools, soft skills)
 - Contact section with email, phone, and social links
 
-Live site: https://manikantaperla07.github.io/personal_portfolio/
+Live site: https://personal-portfolio-two-orcin-17.vercel.app/
 
 ## Tech Stack
 
