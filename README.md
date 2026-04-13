@@ -1,5 +1,7 @@
 # Personal Portfolio
 
+[![CI](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml)
+
 A modern, responsive personal portfolio website built with React, Vite, Tailwind CSS, and Framer Motion.
 
 This portfolio showcases:
@@ -30,6 +32,7 @@ Live site: https://manikantaperla07.github.io/personal_portfolio/
 - Project carousel with preview cards
 - Downloadable CV integration
 - Clean dark-themed visual design
+- Automated CI checks on push and pull requests
 
 ## Project Structure
 
