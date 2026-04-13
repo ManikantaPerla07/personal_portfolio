@@ -1,8 +1,27 @@
 {
-  "homepage": "https://sudevo7.github.io/personal-portfolio/",
   "name": "personal-portfolio",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
+  "description": "Personal portfolio website of Perla Manikanta built with React, Vite, Tailwind CSS, and Framer Motion.",
+  "homepage": "https://manikantaperla07.github.io/personal_portfolio/",
+  "author": "Perla Manikanta",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ManikantaPerla07/personal_portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ManikantaPerla07/personal_portfolio/issues"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "vite",
+    "tailwindcss",
+    "framer-motion",
+    "developer-portfolio",
+    "personal-website"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
