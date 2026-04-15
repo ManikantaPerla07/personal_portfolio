@@ -1,12 +1,8 @@
-Great choice. Here are both:
-
-## Version 2: Premium Recruiter Style README
-
 <div align="center">
 
 # Personal Portfolio
 
-A polished developer portfolio built to present projects, technical strengths, and career-ready profile details with a premium UI/UX experience.
+Modern, responsive portfolio website built to showcase professional profile, projects, certifications, education, and contact details with a polished animated UI.
 
 [![CI](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml)
 [![Live Site](https://img.shields.io/badge/Live-Vercel-black?logo=vercel&logoColor=white)](https://personal-portfolio-two-orcin-17.vercel.app/)
@@ -17,101 +13,39 @@ A polished developer portfolio built to present projects, technical strengths, a
 
 </div>
 
-## Why This Portfolio Stands Out
+## Table of Contents
 
-- Clear professional positioning for recruiters and hiring managers
-- Smooth motion design and responsive layouts across devices
-- Organized storytelling: profile, education, skills, achievements, projects, contact
-- Fast modern frontend stack with production-ready build flow
-
-## Live Demo
-
-- Website: https://personal-portfolio-two-orcin-17.vercel.app/
-- Repository: https://github.com/ManikantaPerla07/personal_portfolio
-
-## Core Highlights
-
-- Professional hero and personal branding section
-- Education and training timeline
-- Certifications and achievements gallery
-- Projects showcase with live links and source links
-- Skills matrix for technical and soft skills
-- Contact section with social profiles and direct reach-out options
-
-## Tech Stack
-
-- React 18
-- Vite 6
-- Tailwind CSS 4
-- Framer Motion
-- React Icons
-- gh-pages
-
-## Local Setup
-
-1. Clone the repository  
-2. Install dependencies with npm install  
-3. Start development with npm run dev  
-4. Build with npm run build  
-5. Preview with npm run preview
-
-## Deployment
-
-- Primary hosting: Vercel
-- Optional hosting: GitHub Pages using npm run deploy
-
-## Contact
-
-- Name: Perla Manikanta
-- Email: perlamanikanta02@gmail.com
-- GitHub: https://github.com/ManikantaPerla07
-- LinkedIn: https://www.linkedin.com/in/manikanta-perla-cse/
-
-## License
-
-MIT License
-
----
-
-## Version 3: README with Screenshots and Roadmap
-
-<div align="center">
-
-# Personal Portfolio
-
-Modern responsive portfolio website to showcase profile, projects, certifications, and skills.
-
-[![CI](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml)
-[![Live Site](https://img.shields.io/badge/Live-Vercel-black?logo=vercel&logoColor=white)](https://personal-portfolio-two-orcin-17.vercel.app/)
-[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-
-</div>
+- [Live Demo](#live-demo)
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Deployment](#deployment)
+- [Available Scripts](#available-scripts)
+- [Customization Guide](#customization-guide)
+- [Contact](#contact)
+- [License](#license)
 
 ## Live Demo
 
 - Website: https://personal-portfolio-two-orcin-17.vercel.app/
 - Repository: https://github.com/ManikantaPerla07/personal_portfolio
+
+## Overview
+
+This portfolio is designed to present a developer profile in a clean, modern, and recruiter-friendly format. It brings together profile highlights, education, certifications, projects, technical skills, and contact details in a single responsive single-page experience.
 
 ## Features
 
-- Fully responsive layout
-- Motion-based section transitions
-- Fullscreen navigation experience
-- Project showcase with links
+- Fully responsive layout for desktop, tablet, and mobile
+- Animated sections and smooth transitions with Framer Motion
+- Fullscreen navigation menu for a premium browsing experience
+- Project showcase with preview cards and external links
+- Education timeline and certification gallery
 - Downloadable CV integration
-- Contact and social section
-
-## Screenshots
-
-Add your images in a folder named docs/screenshots, then use these entries:
-
-!Home
-!About
-!Projects
-!Skills
-!Contact
+- Clean dark-themed visual design with consistent spacing and typography
+- Automated CI checks on push and pull requests
 
 ## Tech Stack
 
@@ -120,63 +54,30 @@ Add your images in a folder named docs/screenshots, then use these entries:
 - Tailwind CSS 4
 - Framer Motion
 - React Icons
+- gh-pages for deployment workflows
 
 ## Project Structure
 
-- src
-  - App.jsx
-  - main.jsx
-  - index.css
-  - components
-    - Home.jsx
-    - About.jsx
-    - Education.jsx
-    - Certification.jsx
-    - Certificate.jsx
-    - PortfolioShowcase.jsx
-    - Skills.jsx
-    - Contact.jsx
-    - Navbar.jsx
-    - Footer.jsx
-    - ProfileCard.jsx
-    - CustomCursor.jsx
-- public
-  - Images
-  - Certificates
-  - CV PDF
+```text
+src/
+  App.jsx                 # Main page composition
+  main.jsx                # React bootstrap
+  index.css               # Global styles and Tailwind import
+  components/
+    Home.jsx
+    About.jsx
+    Education.jsx
+    Certification.jsx
+    Certificate.jsx
+    PortfolioShowcase.jsx
+    Skills.jsx
+    Contact.jsx
+    Navbar.jsx
+    Footer.jsx
+    ProfileCard.jsx
+    CustomCursor.jsx
 
-## Getting Started
-
-1. git clone https://github.com/ManikantaPerla07/personal_portfolio.git  
-2. cd personal_portfolio  
-3. npm install  
-4. npm run dev
-
-## Deployment
-
-- Vercel for live hosting
-- GitHub Pages supported with npm run deploy
-
-## Roadmap
-
-- Add blog/articles section
-- Add project filtering by tags
-- Add multilingual support
-- Add accessibility improvements and keyboard navigation
-- Add Lighthouse performance optimization pass
-- Add contact form backend integration
-
-## Contact
-
-- Name: Perla Manikanta
-- Email: perlamanikanta02@gmail.com
-- GitHub: https://github.com/ManikantaPerla07
-- LinkedIn: https://www.linkedin.com/in/manikanta-perla-cse/
-
-## License
-
-MIT License
-
----
-
-If you want, I can also give you a final merged version that combines the premium recruiter tone plus screenshots plus roadmap in one best README so you only paste once.
+public/
+  Profile and project images
+  Certification images
+  CV PDF
