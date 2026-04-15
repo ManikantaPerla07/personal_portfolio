@@ -5,7 +5,7 @@
 Modern, responsive portfolio website built to showcase professional profile, projects, certifications, education, and contact details with a polished animated UI.
 
 [![CI](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ManikantaPerla07/personal_portfolio/actions/workflows/ci.yml)
-[![Live Site](https://img.shields.io/badge/Live-Vercel-black?logo=vercel&logoColor=white)](https://personal-portfolio-two-orcin-17.vercel.app/)
+[![Live Site](https://img.shields.io/badge/Live-Vercel-black?logo=vercel&logoColor=white)](https://personal-portfolio-tk11.vercel.app/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -29,7 +29,7 @@ Modern, responsive portfolio website built to showcase professional profile, pro
 
 ## Live Demo
 
-- Website: https://personal-portfolio-two-orcin-17.vercel.app/
+- Website: https://personal-portfolio-tk11.vercel.app/
 - Repository: https://github.com/ManikantaPerla07/personal_portfolio
 
 ## Overview
