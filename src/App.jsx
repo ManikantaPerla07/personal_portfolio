@@ -1,4 +1,3 @@
-import React from 'react';
 import Home from './components/Home';
 import CustomCursor from './components/CustomCursor';
 import About from './components/About';
@@ -11,7 +10,7 @@ import Contact from './components/Contact';
 
 const App = () => {
   return (
-    <div className="bg-black text-white min-h-screen font-sans">
+    <div className="min-h-screen bg-transparent text-zinc-100 selection:bg-cyan-300 selection:text-black">
       <CustomCursor />
       <Home />
       <About />

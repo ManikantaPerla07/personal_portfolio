@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaArrowLeft, FaArrowRight, FaExternalLinkAlt } from "react-icons/fa";
 import { FiAward } from "react-icons/fi";

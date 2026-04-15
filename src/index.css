@@ -1,1 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@600;700&display=swap");
 @import "tailwindcss";
+
+:root {
+	--bg-main: #020202;
+	--text-main: #f4f4f5;
+	--text-muted: #a1a1aa;
+	--accent: #67e8f9;
+	--font-body: "Manrope", sans-serif;
+	--font-display: "Sora", sans-serif;
+	--font-tech: "Space Grotesk", sans-serif;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+	width: 100%;
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	overflow-x: hidden;
+	font-family: var(--font-body);
+	color: var(--text-main);
+	background:
+		radial-gradient(circle at 12% 10%, rgba(255, 255, 255, 0.06), transparent 26%),
+		radial-gradient(circle at 88% 42%, rgba(56, 189, 248, 0.06), transparent 30%),
+		var(--bg-main);
+	background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+	font-family: var(--font-display);
+}
+
+.font-tech {
+	font-family: var(--font-tech);
+}
+
+.section-divider {
+	height: 1px;
+	max-width: 1100px;
+	margin: 0 auto 2.5rem;
+	background: linear-gradient(
+		90deg,
+		rgba(255, 255, 255, 0),
+		rgba(56, 189, 248, 0.42),
+		rgba(255, 255, 255, 0)
+	);
+	background-size: 200% 100%;
+	animation: dividerShift 8s linear infinite;
+	opacity: 0.7;
+}
+
+@keyframes dividerShift {
+	0% {
+		background-position: 0% 50%;
+	}
+	100% {
+		background-position: 200% 50%;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	.section-divider {
+		animation: none;
+	}
+}

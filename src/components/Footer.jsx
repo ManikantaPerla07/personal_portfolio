@@ -1,4 +1,3 @@
-import React from 'react';
 import { FaArrowUp, FaEnvelope, FaPhone } from 'react-icons/fa';
 
 const Footer = () => {

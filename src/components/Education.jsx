@@ -1,16 +1,23 @@
-import React from "react";
 import { FaGraduationCap, FaCertificate, FaSchool } from "react-icons/fa";
+import { motion } from "framer-motion";
 
 const Education = () => {
   return (
-    <section className="bg-black text-white w-full py-20 px-6 md:px-20" id="education">
-      <div className="max-w-5xl mx-auto flex flex-col items-center">
+    <section className="bg-transparent text-white w-full py-20 px-6 md:px-20" id="education">
+      <div className="section-divider" aria-hidden="true" />
+      <motion.div
+        className="max-w-5xl mx-auto flex flex-col items-center"
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.15 }}
+        transition={{ duration: 0.55, ease: "easeOut", delay: 0.08 }}
+      >
         
-        <div className="border border-gray-600 rounded-full px-4 py-1 text-xs uppercase tracking-widest mb-10 text-gray-400 text-center">
+        <div className="border border-cyan-300/40 bg-cyan-300/10 rounded-full px-4 py-1 text-xs uppercase tracking-widest mb-10 text-cyan-200 text-center">
           Education & Training
         </div>
 
-        <h2 className="text-4xl md:text-5xl lg:text-5xl font-extrabold italic mb-16 text-center">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-extrabold italic mb-16 text-center">
           Training
         </h2>
 
@@ -66,7 +73,7 @@ const Education = () => {
           </div>
         </div>
 
-        <h2 className="text-4xl md:text-5xl lg:text-5xl font-extrabold italic mb-16 text-center mt-16">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-extrabold italic mb-16 text-center mt-16">
           Education
         </h2>
 
@@ -78,7 +85,7 @@ const Education = () => {
             <div className="absolute -left-10 md:-left-[54px] top-1 w-8 h-8 md:w-10 md:h-10 bg-white rounded-full flex items-center justify-center text-black shadow-[0_0_15px_rgba(255,255,255,0.5)] group-hover:scale-110 transition duration-300">
               <FaGraduationCap className="text-sm md:text-lg" />
             </div>
-            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-6 md:p-8 hover:border-gray-500 transition duration-300">
+            <div className="bg-gray-900/90 border border-gray-800 rounded-2xl p-6 md:p-8 hover:border-cyan-300/40 hover:-translate-y-1 transition duration-300">
               <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
                 <h3 className="text-xl md:text-2xl font-bold">Bachelor of Technology (CSE)</h3>
                 <span className="text-gray-500 text-sm font-semibold mt-2 md:mt-0 tracking-wider">PRESENT</span>
@@ -95,7 +102,7 @@ const Education = () => {
             <div className="absolute -left-10 md:-left-[54px] top-1 w-8 h-8 md:w-10 md:h-10 bg-white rounded-full flex items-center justify-center text-black shadow-[0_0_15px_rgba(255,255,255,0.5)] group-hover:scale-110 transition duration-300">
               <FaSchool className="text-sm md:text-lg" />
             </div>
-            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-6 md:p-8 hover:border-gray-500 transition duration-300">
+            <div className="bg-gray-900/90 border border-gray-800 rounded-2xl p-6 md:p-8 hover:border-cyan-300/40 hover:-translate-y-1 transition duration-300">
               <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
                 <h3 className="text-xl md:text-2xl font-bold">Intermediate (PCM)</h3>
                 <span className="text-gray-500 text-sm font-semibold mt-2 md:mt-0 tracking-wider">2023</span>
@@ -107,9 +114,26 @@ const Education = () => {
             </div>
           </div>
 
+          {/* Item: Matriculation */}
+          <div className="relative group">
+            <div className="absolute -left-10 md:-left-[54px] top-1 w-8 h-8 md:w-10 md:h-10 bg-white rounded-full flex items-center justify-center text-black shadow-[0_0_15px_rgba(255,255,255,0.5)] group-hover:scale-110 transition duration-300">
+              <FaSchool className="text-sm md:text-lg" />
+            </div>
+            <div className="bg-gray-900/90 border border-gray-800 rounded-2xl p-6 md:p-8 hover:border-cyan-300/40 hover:-translate-y-1 transition duration-300">
+              <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
+                <h3 className="text-xl md:text-2xl font-bold">Matriculation</h3>
+                <span className="text-gray-500 text-sm font-semibold mt-2 md:mt-0 tracking-wider">2021</span>
+              </div>
+              <p className="text-blue-400 font-semibold mb-4 text-sm uppercase tracking-wide">Sri Chaitanya School</p>
+              <p className="text-gray-400 text-sm md:text-base leading-relaxed">
+                Completed secondary education with a perfect 10 CGPA, demonstrating strong academic consistency.
+              </p>
+            </div>
+          </div>
+
         </div>
 
-      </div>
+      </motion.div>
     </section>
   );
 };

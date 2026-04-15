@@ -1,4 +1,3 @@
-import React, { useState } from "react";
 import { motion } from "framer-motion";
 import html from "../icons/html.svg";
 import css from "../icons/css.svg";
@@ -43,21 +42,17 @@ const Technologies = () => {
       </p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
         {techStack.map((tech, i) => {
-          const [isHovered, setIsHovered] = useState(false);
-
           return (
             <motion.div
               key={i}
               initial={{ scale: 0 }}
               whileInView={{ scale: 1 }}
-              className="p-6 rounded-lg bg-gray-700 hover:bg-gray-600 transition flex items-center space-x-6"
-              onMouseEnter={() => setIsHovered(true)}
-              onMouseLeave={() => setIsHovered(false)}
+              className="group p-6 rounded-lg bg-gray-700 hover:bg-gray-600 transition flex items-center space-x-6"
             >
               <img
                 src={tech.img}
                 alt={tech.name}
-                className={`w-12 h-12 transition duration-300 ${isHovered ? "grayscale-0" : "grayscale"}`}
+                className="w-12 h-12 transition duration-300 grayscale group-hover:grayscale-0"
               />
               <div>
                 <h3 className="text-xl font-bold text-gray-100">{tech.name}</h3>

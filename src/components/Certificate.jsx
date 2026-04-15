@@ -1,5 +1,5 @@
-import React from "react";
 import { FaAward } from "react-icons/fa";
+import { motion } from "framer-motion";
 
 const baseUrl = import.meta.env.BASE_URL;
 
@@ -32,20 +32,27 @@ const certificateItems = [
 
 const Certificate = () => {
   return (
-    <section className="bg-black text-white py-24 px-6 md:px-20" id="certificate">
-      <div className="max-w-7xl mx-auto">
+    <section className="bg-transparent text-white py-24 px-6 md:px-20" id="certificate">
+      <div className="section-divider" aria-hidden="true" />
+      <motion.div
+        className="max-w-7xl mx-auto"
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.12 }}
+        transition={{ duration: 0.5, ease: "easeOut", delay: 0.12 }}
+      >
         <div className="flex flex-col items-center mb-14">
-          <div className="border border-gray-600 rounded-full px-4 py-1 text-xs uppercase tracking-widest mb-6 text-gray-400 text-center">
+          <div className="border border-cyan-300/40 bg-cyan-300/10 rounded-full px-4 py-1 text-xs uppercase tracking-widest mb-6 text-cyan-200 text-center">
             Achievements
           </div>
-          <h2 className="text-4xl md:text-5xl font-extrabold italic text-center">Certificate</h2>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold italic text-center">Achievements</h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
           {certificateItems.map((item, index) => (
             <article
               key={index}
-              className="rounded-2xl overflow-hidden border border-gray-700 bg-gray-900 hover:border-gray-400 transition-colors shadow-xl"
+              className="rounded-2xl overflow-hidden border border-gray-700 bg-gray-900/90 hover:border-cyan-300/40 hover:-translate-y-1 transition duration-300 shadow-xl"
             >
               <div className="h-64 md:h-72 overflow-hidden bg-black/40">
                 <img src={item.image} alt={item.title} className="w-full h-full object-contain p-2" />
@@ -63,7 +70,7 @@ const Certificate = () => {
             </article>
           ))}
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 };

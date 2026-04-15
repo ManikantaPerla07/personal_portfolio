@@ -1,6 +1,6 @@
-import React from "react";
-import { FaCode, FaTools, FaLightbulb, FaJava, FaHtml5, FaCss3Alt, FaGithub, FaDatabase, FaLaptopCode, FaChartBar, FaRobot, FaBrain, FaPuzzlePiece, FaHandsHelping, FaSyncAlt, FaTasks, FaComments } from "react-icons/fa";
-import { SiC, SiCplusplus, SiJavascript, SiMysql, SiPython } from "react-icons/si";
+import { motion } from "framer-motion";
+import { FaCode, FaTools, FaLightbulb, FaJava, FaHtml5, FaCss3Alt, FaCodeBranch, FaRobot, FaBrain, FaPuzzlePiece, FaHandsHelping, FaSyncAlt, FaTasks, FaComments, FaChartBar } from "react-icons/fa";
+import { SiC, SiCplusplus, SiJavascript, SiMysql, SiPython, SiGit, SiGithub, SiNumpy, SiPandas, SiReact } from "react-icons/si";
 
 const Skills = () => {
   const languages = [
@@ -13,13 +13,13 @@ const Skills = () => {
   ];
 
   const tools = [
-    { name: "Git & GitHub", icon: <FaGithub /> },
+    { name: "Git & GitHub", icon: <div className="flex leading-none"><SiGit /><SiGithub /></div> },
     { name: "VS Code", icon: <FaCode /> },
     { name: "MySQL", icon: <SiMysql /> },
-    { name: "Web Dev", icon: <FaLaptopCode /> },
-    { name: "DSA", icon: <FaDatabase /> },
-    { name: "NumPy", icon: <FaChartBar /> },
-    { name: "Pandas", icon: <FaChartBar /> },
+    { name: "Web Dev", icon: <SiReact /> },
+    { name: "DSA", icon: <FaCodeBranch /> },
+    { name: "NumPy", icon: <SiNumpy /> },
+    { name: "Pandas", icon: <SiPandas /> },
     { name: "scikit-learn", icon: <FaChartBar /> },
     { name: "Matplotlib", icon: <FaChartBar /> },
     { name: "Seaborn", icon: <FaChartBar /> },
@@ -36,21 +36,28 @@ const Skills = () => {
   ];
 
   return (
-    <section className="bg-black text-white w-full py-20 px-6 md:px-20" id="skills">
-      <div className="max-w-5xl mx-auto flex flex-col items-center">
+    <section className="bg-transparent text-white w-full py-20 px-6 md:px-20" id="skills">
+      <div className="section-divider" aria-hidden="true" />
+      <motion.div
+        className="max-w-5xl mx-auto flex flex-col items-center"
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.12 }}
+        transition={{ duration: 0.52, ease: "easeOut", delay: 0.2 }}
+      >
         
-        <div className="border border-gray-600 rounded-full px-4 py-1 text-xs uppercase tracking-widest mb-10 text-gray-400 text-center">
+        <div className="border border-cyan-300/40 bg-cyan-300/10 rounded-full px-4 py-1 text-xs uppercase tracking-widest mb-10 text-cyan-200 text-center">
           Expertise & Skills
         </div>
         
-        <h2 className="text-4xl md:text-5xl lg:text-5xl font-extrabold italic mb-16 text-center">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-extrabold italic mb-16 text-center">
           What I Do Best
         </h2>
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 w-full max-w-7xl">
           
           {/* Languages */}
-          <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-gray-500 transition duration-300 group flex flex-col h-full items-start">
+          <div className="bg-gray-900/90 border border-gray-800 rounded-2xl p-8 hover:border-cyan-300/40 hover:-translate-y-1 transition duration-300 group flex flex-col h-full items-start">
             <div className="flex items-center space-x-4 mb-8">
               <div className="w-12 h-12 bg-white rounded-full flex flex-shrink-0 items-center justify-center text-black group-hover:scale-110 transition duration-300">
                 <FaCode className="text-xl" />
@@ -59,7 +66,7 @@ const Skills = () => {
             </div>
             <div className="flex flex-wrap gap-3 w-full">
               {languages.map((tech, i) => (
-                <span key={i} className="flex items-center gap-2 px-4 py-2 bg-gray-800 border border-gray-700 rounded-xl text-sm text-blue-300 font-semibold shadow-sm transition hover:bg-gray-700 hover:scale-105">
+                <span key={i} className="flex items-center gap-2 px-4 py-2 bg-gray-800 border border-gray-700 rounded-xl text-sm text-blue-300 font-semibold shadow-sm transition hover:bg-gray-700 hover:border-cyan-300/40 hover:scale-105">
                   <span className="text-lg">{tech.icon}</span>
                   {tech.name}
                 </span>
@@ -68,7 +75,7 @@ const Skills = () => {
           </div>
 
           {/* Tools & Platforms */}
-          <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-gray-500 transition duration-300 group flex flex-col h-full items-start">
+          <div className="bg-gray-900/90 border border-gray-800 rounded-2xl p-8 hover:border-cyan-300/40 hover:-translate-y-1 transition duration-300 group flex flex-col h-full items-start">
             <div className="flex items-center space-x-4 mb-8">
               <div className="w-12 h-12 bg-white rounded-full flex flex-shrink-0 items-center justify-center text-black group-hover:scale-110 transition duration-300">
                 <FaTools className="text-xl" />
@@ -77,7 +84,7 @@ const Skills = () => {
             </div>
             <div className="flex flex-wrap gap-3 w-full">
               {tools.map((tech, i) => (
-                <span key={i} className="flex items-center gap-2 px-4 py-2 bg-gray-800 border border-gray-700 rounded-xl text-sm text-green-300 font-semibold shadow-sm transition hover:bg-gray-700 hover:scale-105">
+                <span key={i} className="flex items-center gap-2 px-4 py-2 bg-gray-800 border border-gray-700 rounded-xl text-sm text-green-300 font-semibold shadow-sm transition hover:bg-gray-700 hover:border-cyan-300/40 hover:scale-105">
                   <span className="text-lg">{tech.icon}</span>
                   {tech.name}
                 </span>
@@ -86,7 +93,7 @@ const Skills = () => {
           </div>
 
           {/* Soft Skills */}
-          <div className="bg-gray-900 border border-gray-800 rounded-2xl p-8 hover:border-gray-500 transition duration-300 group flex flex-col h-full items-start">
+          <div className="bg-gray-900/90 border border-gray-800 rounded-2xl p-8 hover:border-cyan-300/40 hover:-translate-y-1 transition duration-300 group flex flex-col h-full items-start">
             <div className="flex items-center space-x-4 mb-8">
               <div className="w-12 h-12 bg-white rounded-full flex flex-shrink-0 items-center justify-center text-black group-hover:scale-110 transition duration-300">
                 <FaLightbulb className="text-xl" />
@@ -95,7 +102,7 @@ const Skills = () => {
             </div>
             <div className="flex flex-wrap gap-3 w-full">
               {softSkills.map((tech, i) => (
-                <span key={i} className="flex items-center gap-2 px-4 py-2 bg-gray-800 border border-gray-700 rounded-xl text-sm text-yellow-300 font-semibold shadow-sm transition hover:bg-gray-700 hover:scale-105">
+                <span key={i} className="flex items-center gap-2 px-4 py-2 bg-gray-800 border border-gray-700 rounded-xl text-sm text-yellow-300 font-semibold shadow-sm transition hover:bg-gray-700 hover:border-cyan-300/40 hover:scale-105">
                   <span className="text-lg">{tech.icon}</span>
                   {tech.name}
                 </span>
@@ -105,7 +112,7 @@ const Skills = () => {
 
         </div>
 
-      </div>
+      </motion.div>
     </section>
   );
 };
